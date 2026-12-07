@@ -36,7 +36,7 @@ int main(void)
     int max = -1;
     int maxno = a;
     for (int i = a; i <= b; i++)
-    {
+    {     
         if (data[i].e > max)
         {
             max = data[i].e;
