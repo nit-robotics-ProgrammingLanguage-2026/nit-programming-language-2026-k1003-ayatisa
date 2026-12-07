@@ -40,7 +40,7 @@ int main(void)
         if (data[i].e > max)
         {
             max = data[i].e;
-            maxno = i;     
+            maxno = i;        
         }
     }
     printf("%d\n", data[maxno].id);
